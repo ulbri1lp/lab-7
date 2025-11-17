@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ex:metadata xmlns:ex="http://www.example.org/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="https://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="https://www.w3.org/2000/01/rdf-schema#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+  <dcterms:title>Oldsmobiles Crossing the Mackinac Bridge</dcterms:title>
+  <dcterms:identifier>2017-03-001.007.052</dcterms:identifier>
+  <dcterms:source>https://cadl.catalogaccess.com/archives/11662</dcterms:source>
+  <dcterms:provenance>https://www.cadl.org/</dcterms:provenance>
+  <dcterms:provenanceStatement>Original shared by the Capital Area District Libraries (CADL)</dcterms:provenanceStatement>
+  <dcterms:creator>Oldsmobile History Center</dcterms:creator>
+  <dcterms:creator>https://cadl.catalogaccess.com/people/1320</dcterms:creator>
+  <dcterms:created>Unknown</dcterms:created>
+  <dcterms:date>1960s/1970s</dcterms:date>
+  <dcterms:subject>Lansing (Mich.)</dcterms:subject>
+  <dcterms:subject>Ingham County (Mich.)</dcterms:subject>
+  <dcterms:subject>Parades &amp; processions</dcterms:subject>
+  <dcterms:subject>Oldsmobile automobile</dcterms:subject>
+  <dcterms:subject>Mackinac Bridge</dcterms:subject>
+  <dcterms:subject>Bridges</dcterms:subject>
+  <dcterms:subject>Cars</dcterms:subject>
+  <dcterms:rights>Copyright Not Evaluated</dcterms:rights>
+  <dcterms:rights>http://rightsstatements.org/vocab/CNE/1.0/</dcterms:rights>
+</ex:metadata>
